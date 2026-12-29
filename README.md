@@ -39,10 +39,10 @@ The cleaned dataset was checked before analysis. Results are saved in `reports/d
 **Cleaning decisions:** Exact duplicate rows were removed with `drop_duplicates()`. Order ID + Product ID pairs were kept because their Quantity, Sales, or Profit values differ, confirming they are separate line items.
 
 ## Project Structure
-- **data/raw/             original dataset (unchanged)
-- **data/processed/       cleaned dataset
-- **notebooks/            analysis notebook
-- **sql/                  SQLite database
-- **excel/                Excel workbook
-- **powerbi/              Power BI dashboard
-- **reports/              exported charts and summaries
+- **data/raw/                 original dataset (unchanged)
+- **data/processed/           cleaned dataset
+- **notebooks/                analysis notebook
+- **sql/                      SQLite database
+- **excel/                    Excel workbook
+- **powerbi/                  Power BI dashboard
+- **reports/                  exported charts and summaries
