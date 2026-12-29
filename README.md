@@ -78,7 +78,7 @@ Discount bands are measured in **line items**, not orders. One order can contain
 
 ## Installation
 
-Requires Python 3.9 or later.
+Requires Python 3.11
 
 ````bash
 pip install -r requirements.txt
